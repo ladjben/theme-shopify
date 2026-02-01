@@ -1,8 +1,9 @@
 import { RevealWaveImage } from "@/components/ui/reveal-wave-image";
+import { DiscoverButton } from "@/components/ui/discover-button";
 
 export default function DemoOne() {
   return (
-    <div className="w-screen h-svh">
+    <div className="relative w-screen h-svh">
       <RevealWaveImage
         src="https://images.unsplash.com/photo-1761839257469-96c78a7c2dd3?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
         waveSpeed={0.2}
@@ -13,6 +14,9 @@ export default function DemoOne() {
         pixelSize={2}
         mouseRadius={0.4}
       />
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
+        <DiscoverButton />
+      </div>
     </div>
   );
 }
